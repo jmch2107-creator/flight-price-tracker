@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-11-29T15:00:02+09:00",
+  "checked_at": "2026-11-29T18:00:02+09:00",
   "nights_egypt": 3,
   "nights_eu": 9,
   "options": {
@@ -55,7 +55,7 @@
     },
     "frankfurt": {
       "city": "프랑크푸르트",
-      "total": 1307965,
+      "total": 1309425,
       "lowest_total": 1307910,
       "legs": [
         {
@@ -67,7 +67,7 @@
         {
           "label": "카이로 → 프랑크푸르트",
           "date": "2027-06-04",
-          "price": 213174,
+          "price": 214634,
           "url": "https://www.google.com/travel/flights?hl=ko&gl=KR&curr=KRW&q=Flights%20from%20CAI%20to%20FRA%20one%20way%20June%204%202027"
         },
         {
