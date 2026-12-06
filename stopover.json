@@ -1,11 +1,11 @@
 {
-  "checked_at": "2026-12-06T09:00:02+09:00",
+  "checked_at": "2026-12-06T21:00:01+09:00",
   "nights_egypt": 3,
   "nights_eu": 9,
   "options": {
     "paris": {
       "city": "파리",
-      "total": 1570184,
+      "total": 1565972,
       "lowest_total": 1547777,
       "legs": [
         {
@@ -23,14 +23,14 @@
         {
           "label": "파리 → 인천",
           "date": "2027-06-13",
-          "price": 735986,
+          "price": 731774,
           "url": "https://www.google.com/travel/flights?hl=ko&gl=KR&curr=KRW&q=Flights%20from%20CDG%20to%20ICN%20one%20way%20June%2013%202027"
         }
       ]
     },
     "rome": {
       "city": "로마",
-      "total": 1568791,
+      "total": 1568862,
       "lowest_total": 1475374,
       "legs": [
         {
@@ -48,14 +48,14 @@
         {
           "label": "로마 → 인천",
           "date": "2027-06-13",
-          "price": 772521,
+          "price": 772592,
           "url": "https://www.google.com/travel/flights?hl=ko&gl=KR&curr=KRW&q=Flights%20from%20FCO%20to%20ICN%20one%20way%20June%2013%202027"
         }
       ]
     },
     "frankfurt": {
       "city": "프랑크푸르트",
-      "total": 1307612,
+      "total": 1320517,
       "lowest_total": 1307612,
       "legs": [
         {
@@ -67,13 +67,13 @@
         {
           "label": "카이로 → 프랑크푸르트",
           "date": "2027-06-04",
-          "price": 192574,
+          "price": 205433,
           "url": "https://www.google.com/travel/flights?hl=ko&gl=KR&curr=KRW&q=Flights%20from%20CAI%20to%20FRA%20one%20way%20June%204%202027"
         },
         {
           "label": "프랑크푸르트 → 인천",
           "date": "2027-06-13",
-          "price": 494338,
+          "price": 494384,
           "url": "https://www.google.com/travel/flights?hl=ko&gl=KR&curr=KRW&q=Flights%20from%20FRA%20to%20ICN%20one%20way%20June%2013%202027"
         }
       ]
