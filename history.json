@@ -7,7 +7,7 @@
     "lowest_seen_at": "2026-10-14T18:00:01+09:00",
     "lowest_source_url": "https://www.kayak.co.kr/flights/ICN-CDG/2027-06-07/2027-06-17?sort=price_a",
     "lowest_travel_dates": "2027-06-07 ~ 2027-06-17 (10박)",
-    "last_checked_at": "2026-12-09T12:00:01+09:00",
+    "last_checked_at": "2026-12-09T15:00:01+09:00",
     "last_checked_price_krw": 1010100,
     "last_checked_confidence": "browser_verified",
     "gap_to_record_pct": 18.4,
@@ -35,19 +35,19 @@
       "google": {
         "price": 1010100,
         "url": "https://www.google.com/travel/flights?hl=ko&gl=KR&curr=KRW&q=Flights%20from%20Incheon%20to%20Paris%20June%207%202027%20to%20June%2017%202027",
-        "checked_at": "2026-12-09T12:00:01+09:00"
+        "checked_at": "2026-12-09T15:00:01+09:00"
       },
       "interpark": {
         "price": 1029900,
         "url": "https://travel.interpark.com/air/search/a:ICN-a:CDG-20270607/a:CDG-a:ICN-20270617?cabin=ECONOMY&adult=1&child=0&infant=0",
         "condition": "외 6개",
-        "checked_at": "2026-12-09T12:00:01+09:00"
+        "checked_at": "2026-12-09T15:00:01+09:00"
       },
       "kayak": {
         "price": 865200,
         "url": "https://www.kayak.co.kr/flights/ICN-CDG/2027-06-07/2027-06-17?sort=price_a",
         "checked_at": "2026-10-23T21:00:02+09:00",
-        "failed_at": "2026-12-09T12:00:01+09:00"
+        "failed_at": "2026-12-09T15:00:01+09:00"
       }
     },
     "best_source": "google",
@@ -67,10 +67,10 @@
     "lowest_seen_at": "2026-10-14T00:00:01+09:00",
     "lowest_source_url": "https://www.kayak.co.kr/flights/ICN-LHR/2027-06-08/2027-06-18?sort=price_a",
     "lowest_travel_dates": "2027-06-08 ~ 2027-06-18 (10박)",
-    "last_checked_at": "2026-12-08T21:00:01+09:00",
-    "last_checked_price_krw": 1057500,
+    "last_checked_at": "2026-12-09T15:00:01+09:00",
+    "last_checked_price_krw": 1055900,
     "last_checked_confidence": "browser_verified",
-    "gap_to_record_pct": 15.8,
+    "gap_to_record_pct": 15.7,
     "outbound_date": "2027-06-08",
     "return_date": "2027-06-18",
     "booking_url": "https://www.google.com/travel/flights?hl=ko&gl=KR&curr=KRW&q=Flights%20from%20Incheon%20to%20London%20June%208%202027%20to%20June%2018%202027",
@@ -93,26 +93,26 @@
     "season_grade": 1,
     "sources": {
       "google": {
-        "price": 1057500,
+        "price": 1055900,
         "url": "https://www.google.com/travel/flights?hl=ko&gl=KR&curr=KRW&q=Flights%20from%20Incheon%20to%20London%20June%208%202027%20to%20June%2018%202027",
-        "checked_at": "2026-12-08T21:00:01+09:00"
+        "checked_at": "2026-12-09T15:00:01+09:00"
       },
       "interpark": {
-        "price": 1085800,
+        "price": 1084000,
         "url": "https://travel.interpark.com/air/search/a:ICN-a:LHR-20270608/a:LHR-a:ICN-20270618?cabin=ECONOMY&adult=1&child=0&infant=0",
         "condition": "외 10개",
-        "checked_at": "2026-12-08T21:00:01+09:00"
+        "checked_at": "2026-12-09T15:00:01+09:00"
       },
       "kayak": {
         "price": 994200,
         "url": "https://www.kayak.co.kr/flights/ICN-LHR/2027-06-08/2027-06-18?sort=price_a",
         "checked_at": "2026-12-07T15:00:01+09:00",
-        "failed_at": "2026-12-08T21:00:01+09:00"
+        "failed_at": "2026-12-09T15:00:01+09:00"
       }
     },
     "best_source": "google",
     "suspicious": false,
-    "prev_checked_price_krw": 1057500,
+    "prev_checked_price_krw": 1055900,
     "lowest_source": "kayak",
     "corroborated": true,
     "lowest_outbound": "2027-06-08",
@@ -123,14 +123,14 @@
     "name_ko": "암스테르담",
     "region": "서유럽",
     "trip_length_days": 12,
-    "lowest_price_krw": 861000,
-    "lowest_seen_at": "2026-11-11T09:00:01+09:00",
-    "lowest_source_url": "https://www.google.com/travel/flights?hl=ko&gl=KR&curr=KRW&q=Flights%20from%20Incheon%20to%20Amsterdam%20June%203%202027%20to%20June%2015%202027",
+    "lowest_price_krw": 845700,
+    "lowest_seen_at": "2026-12-09T15:00:01+09:00",
+    "lowest_source_url": "https://travel.interpark.com/air/search/a:ICN-a:AMS-20270603/a:AMS-a:ICN-20270615?cabin=ECONOMY&adult=1&child=0&infant=0",
     "lowest_travel_dates": "2027-06-03 ~ 2027-06-15 (12박)",
-    "last_checked_at": "2026-12-08T21:00:01+09:00",
-    "last_checked_price_krw": 898500,
+    "last_checked_at": "2026-12-09T15:00:01+09:00",
+    "last_checked_price_krw": 845700,
     "last_checked_confidence": "browser_verified",
-    "gap_to_record_pct": 4.4,
+    "gap_to_record_pct": 0.0,
     "outbound_date": "2027-06-03",
     "return_date": "2027-06-15",
     "booking_url": "https://travel.interpark.com/air/search/a:ICN-a:AMS-20270603/a:AMS-a:ICN-20270615?cabin=ECONOMY&adult=1&child=0&infant=0",
@@ -153,27 +153,27 @@
     "season_grade": 1,
     "sources": {
       "google": {
-        "price": 921400,
+        "price": 863300,
         "url": "https://www.google.com/travel/flights?hl=ko&gl=KR&curr=KRW&q=Flights%20from%20Incheon%20to%20Amsterdam%20June%203%202027%20to%20June%2015%202027",
-        "checked_at": "2026-12-08T21:00:01+09:00"
+        "checked_at": "2026-12-09T15:00:01+09:00"
       },
       "interpark": {
-        "price": 898500,
+        "price": 845700,
         "url": "https://travel.interpark.com/air/search/a:ICN-a:AMS-20270603/a:AMS-a:ICN-20270615?cabin=ECONOMY&adult=1&child=0&infant=0",
         "condition": "외 10개",
-        "checked_at": "2026-12-08T21:00:01+09:00"
+        "checked_at": "2026-12-09T15:00:01+09:00"
       },
       "kayak": {
         "price": 899500,
         "url": "https://www.kayak.co.kr/flights/ICN-AMS/2027-06-03/2027-06-15?sort=price_a",
         "checked_at": "2026-12-07T15:00:01+09:00",
-        "failed_at": "2026-12-08T21:00:01+09:00"
+        "failed_at": "2026-12-09T15:00:01+09:00"
       }
     },
     "best_source": "interpark",
     "suspicious": false,
-    "prev_checked_price_krw": 898500,
-    "lowest_source": "google",
+    "prev_checked_price_krw": 845700,
+    "lowest_source": "interpark",
     "lowest_outbound": "2027-06-03",
     "lowest_return": "2027-06-15",
     "lowest_trip_len": 12,
@@ -182,18 +182,18 @@
   "rome": {
     "name_ko": "로마",
     "region": "남유럽",
-    "trip_length_days": 10,
+    "trip_length_days": 11,
     "lowest_price_krw": 818013,
     "lowest_seen_at": "2026-09-29T12:00:02+09:00",
     "lowest_source_url": "https://www.kayak.co.kr/flights/ICN-FCO/2027-06-07/2027-06-19?sort=price_a",
     "lowest_travel_dates": "2027-06-07 ~ 2027-06-19 (12박)",
-    "last_checked_at": "2026-12-08T21:00:01+09:00",
-    "last_checked_price_krw": 898600,
+    "last_checked_at": "2026-12-09T15:00:01+09:00",
+    "last_checked_price_krw": 917000,
     "last_checked_confidence": "browser_verified",
-    "gap_to_record_pct": 9.9,
-    "outbound_date": "2027-10-18",
-    "return_date": "2027-10-28",
-    "booking_url": "https://www.google.com/travel/flights?hl=ko&gl=KR&curr=KRW&q=Flights%20from%20Incheon%20to%20Rome%20October%2018%202027%20to%20October%2028%202027",
+    "gap_to_record_pct": 12.1,
+    "outbound_date": "2027-10-22",
+    "return_date": "2027-11-02",
+    "booking_url": "https://www.google.com/travel/flights?hl=ko&gl=KR&curr=KRW&q=Flights%20from%20Incheon%20to%20Rome%20October%2022%202027%20to%20November%202%202027",
     "lowest_confidence": "browser_verified",
     "season_months": [
       3,
@@ -213,26 +213,26 @@
     "season_grade": 1,
     "sources": {
       "google": {
-        "price": 898600,
-        "url": "https://www.google.com/travel/flights?hl=ko&gl=KR&curr=KRW&q=Flights%20from%20Incheon%20to%20Rome%20October%2018%202027%20to%20October%2028%202027",
-        "checked_at": "2026-12-08T21:00:01+09:00"
+        "price": 917000,
+        "url": "https://www.google.com/travel/flights?hl=ko&gl=KR&curr=KRW&q=Flights%20from%20Incheon%20to%20Rome%20October%2022%202027%20to%20November%202%202027",
+        "checked_at": "2026-12-09T15:00:01+09:00"
       },
       "interpark": {
-        "price": 1113600,
-        "url": "https://travel.interpark.com/air/search/a:ICN-a:FCO-20271018/a:FCO-a:ICN-20271028?cabin=ECONOMY&adult=1&child=0&infant=0",
+        "price": 937200,
+        "url": "https://travel.interpark.com/air/search/a:ICN-a:FCO-20271022/a:FCO-a:ICN-20271102?cabin=ECONOMY&adult=1&child=0&infant=0",
         "condition": "외 6개",
-        "checked_at": "2026-12-08T21:00:01+09:00"
+        "checked_at": "2026-12-09T15:00:01+09:00"
       },
       "kayak": {
         "price": 1093620,
         "url": "https://www.kayak.co.kr/flights/ICN-FCO/2027-06-18/2027-06-29?sort=price_a",
         "checked_at": "2026-12-07T15:00:01+09:00",
-        "failed_at": "2026-12-08T21:00:01+09:00"
+        "failed_at": "2026-12-09T15:00:01+09:00"
       }
     },
     "best_source": "google",
     "suspicious": false,
-    "prev_checked_price_krw": 898600,
+    "prev_checked_price_krw": 917000,
     "lowest_source": "kayak",
     "corroborated": true,
     "lowest_outbound": "2027-06-07",
@@ -247,7 +247,7 @@
     "lowest_seen_at": "2026-12-07T15:00:01+09:00",
     "lowest_source_url": "https://www.kayak.co.kr/flights/ICN-FRA/2027-06-07/2027-06-17?sort=price_a",
     "lowest_travel_dates": "2027-06-07 ~ 2027-06-17 (10박)",
-    "last_checked_at": "2026-12-09T00:00:02+09:00",
+    "last_checked_at": "2026-12-09T15:00:01+09:00",
     "last_checked_price_krw": 700600,
     "last_checked_confidence": "browser_verified",
     "gap_to_record_pct": 0.9,
@@ -273,21 +273,21 @@
     "season_grade": 1,
     "sources": {
       "google": {
-        "price": 702100,
+        "price": 701000,
         "url": "https://www.google.com/travel/flights?hl=ko&gl=KR&curr=KRW&q=Flights%20from%20Incheon%20to%20Frankfurt%20June%207%202027%20to%20June%2017%202027",
-        "checked_at": "2026-12-09T00:00:02+09:00"
+        "checked_at": "2026-12-09T15:00:01+09:00"
       },
       "interpark": {
         "price": 700600,
         "url": "https://travel.interpark.com/air/search/a:ICN-a:FRA-20270607/a:FRA-a:ICN-20270617?cabin=ECONOMY&adult=1&child=0&infant=0",
         "condition": "외 10개",
-        "checked_at": "2026-12-09T00:00:02+09:00"
+        "checked_at": "2026-12-09T15:00:01+09:00"
       },
       "kayak": {
         "price": 694260,
         "url": "https://www.kayak.co.kr/flights/ICN-FRA/2027-06-07/2027-06-17?sort=price_a",
         "checked_at": "2026-12-07T15:00:01+09:00",
-        "failed_at": "2026-12-09T00:00:02+09:00"
+        "failed_at": "2026-12-09T15:00:01+09:00"
       }
     },
     "best_source": "interpark",
@@ -307,13 +307,13 @@
     "lowest_seen_at": "2026-09-24T15:00:02+09:00",
     "lowest_source_url": "https://www.kayak.co.kr/flights/ICN-PRG/2027-06-10/2027-06-22?sort=price_a",
     "lowest_travel_dates": "2027-06-10 ~ 2027-06-22 (12박)",
-    "last_checked_at": "2026-12-09T00:00:02+09:00",
-    "last_checked_price_krw": 1039100,
+    "last_checked_at": "2026-12-09T15:00:01+09:00",
+    "last_checked_price_krw": 1039751,
     "last_checked_confidence": "browser_verified",
-    "gap_to_record_pct": 33.4,
+    "gap_to_record_pct": 33.5,
     "outbound_date": "2027-06-10",
     "return_date": "2027-06-22",
-    "booking_url": "https://travel.interpark.com/air/search/a:ICN-a:PRG-20270610/a:PRG-a:ICN-20270622?cabin=ECONOMY&adult=1&child=0&infant=0",
+    "booking_url": "https://www.google.com/travel/flights?hl=ko&gl=KR&curr=KRW&q=Flights%20from%20Incheon%20to%20Prague%20June%2010%202027%20to%20June%2022%202027",
     "lowest_confidence": "browser_verified",
     "season_months": [
       3,
@@ -333,26 +333,26 @@
     "season_grade": 1,
     "sources": {
       "google": {
-        "price": 1065200,
+        "price": 1039751,
         "url": "https://www.google.com/travel/flights?hl=ko&gl=KR&curr=KRW&q=Flights%20from%20Incheon%20to%20Prague%20June%2010%202027%20to%20June%2022%202027",
-        "checked_at": "2026-12-09T00:00:02+09:00"
+        "checked_at": "2026-12-09T15:00:01+09:00"
       },
       "interpark": {
-        "price": 1039100,
+        "price": 1061100,
         "url": "https://travel.interpark.com/air/search/a:ICN-a:PRG-20270610/a:PRG-a:ICN-20270622?cabin=ECONOMY&adult=1&child=0&infant=0",
         "condition": "외 6개",
-        "checked_at": "2026-12-09T00:00:02+09:00"
+        "checked_at": "2026-12-09T15:00:01+09:00"
       },
       "kayak": {
         "price": 1029087,
         "url": "https://www.kayak.co.kr/flights/ICN-PRG/2027-06-10/2027-06-22?sort=price_a",
         "checked_at": "2026-12-07T15:00:01+09:00",
-        "failed_at": "2026-12-09T00:00:02+09:00"
+        "failed_at": "2026-12-09T15:00:01+09:00"
       }
     },
-    "best_source": "interpark",
+    "best_source": "google",
     "suspicious": false,
-    "prev_checked_price_krw": 1039100,
+    "prev_checked_price_krw": 1039751,
     "corroborated": true,
     "lowest_source": "kayak",
     "lowest_outbound": "2027-06-10",
@@ -367,7 +367,7 @@
     "lowest_seen_at": "2026-10-07T09:00:02+09:00",
     "lowest_source_url": "https://travel.interpark.com/air/search/a:ICN-a:BUD-20270601/a:BUD-a:ICN-20270611?cabin=ECONOMY&adult=1&child=0&infant=0",
     "lowest_travel_dates": "2027-06-01 ~ 2027-06-11 (10박)",
-    "last_checked_at": "2026-12-09T00:00:02+09:00",
+    "last_checked_at": "2026-12-09T15:00:01+09:00",
     "last_checked_price_krw": 918000,
     "last_checked_confidence": "browser_verified",
     "gap_to_record_pct": 19.8,
@@ -393,21 +393,21 @@
     "season_grade": 1,
     "sources": {
       "google": {
-        "price": 1170400,
+        "price": 1169200,
         "url": "https://www.google.com/travel/flights?hl=ko&gl=KR&curr=KRW&q=Flights%20from%20Incheon%20to%20Budapest%20June%201%202027%20to%20June%2011%202027",
-        "checked_at": "2026-12-09T00:00:02+09:00"
+        "checked_at": "2026-12-09T15:00:01+09:00"
       },
       "interpark": {
         "price": 918000,
         "url": "https://travel.interpark.com/air/search/a:ICN-a:BUD-20270601/a:BUD-a:ICN-20270611?cabin=ECONOMY&adult=1&child=0&infant=0",
         "condition": "외 10개",
-        "checked_at": "2026-12-09T00:00:02+09:00"
+        "checked_at": "2026-12-09T15:00:01+09:00"
       },
       "kayak": {
         "price": 900800,
         "url": "https://www.kayak.co.kr/flights/ICN-BUD/2027-06-01/2027-06-11?sort=price_a",
         "checked_at": "2026-12-07T15:00:01+09:00",
-        "failed_at": "2026-12-09T00:00:02+09:00"
+        "failed_at": "2026-12-09T15:00:01+09:00"
       }
     },
     "best_source": "interpark",
@@ -427,7 +427,7 @@
     "lowest_seen_at": "2026-09-25T12:00:01+09:00",
     "lowest_source_url": "https://www.kayak.co.kr/flights/ICN-WAW/2027-06-03/2027-06-15?sort=price_a",
     "lowest_travel_dates": "2027-06-03 ~ 2027-06-15 (12박)",
-    "last_checked_at": "2026-12-09T09:00:01+09:00",
+    "last_checked_at": "2026-12-09T15:00:01+09:00",
     "last_checked_price_krw": 1022000,
     "last_checked_confidence": "browser_verified",
     "gap_to_record_pct": 29.3,
@@ -455,19 +455,19 @@
       "google": {
         "price": 1022000,
         "url": "https://www.google.com/travel/flights?hl=ko&gl=KR&curr=KRW&q=Flights%20from%20Incheon%20to%20Warsaw%20June%203%202027%20to%20June%2015%202027",
-        "checked_at": "2026-12-09T09:00:01+09:00"
+        "checked_at": "2026-12-09T15:00:01+09:00"
       },
       "interpark": {
         "price": 1035600,
         "url": "https://travel.interpark.com/air/search/a:ICN-a:WAW-20270603/a:WAW-a:ICN-20270615?cabin=ECONOMY&adult=1&child=0&infant=0",
         "condition": "외 6개",
-        "checked_at": "2026-12-09T09:00:01+09:00"
+        "checked_at": "2026-12-09T15:00:01+09:00"
       },
       "kayak": {
         "price": 1057100,
         "url": "https://www.kayak.co.kr/flights/ICN-WAW/2027-06-03/2027-06-15?sort=price_a",
         "checked_at": "2026-12-07T15:00:01+09:00",
-        "failed_at": "2026-12-09T09:00:01+09:00"
+        "failed_at": "2026-12-09T15:00:01+09:00"
       }
     },
     "best_source": "google",
@@ -482,18 +482,18 @@
   "zagreb": {
     "name_ko": "자그레브",
     "region": "동유럽",
-    "trip_length_days": 10,
+    "trip_length_days": 12,
     "lowest_price_krw": 873100,
     "lowest_seen_at": "2026-09-11T00:00:01+09:00",
     "lowest_source_url": "https://www.google.com/travel/flights?hl=ko&gl=KR&curr=KRW&q=Flights%20from%20Incheon%20to%20Zagreb%20June%203%202027%20to%20June%2015%202027",
     "lowest_travel_dates": "2027-06-03 ~ 2027-06-15 (12박)",
-    "last_checked_at": "2026-12-09T09:00:01+09:00",
-    "last_checked_price_krw": 1347600,
+    "last_checked_at": "2026-12-09T15:00:01+09:00",
+    "last_checked_price_krw": 1384050,
     "last_checked_confidence": "browser_verified",
-    "gap_to_record_pct": 54.3,
-    "outbound_date": "2027-08-05",
-    "return_date": "2027-08-15",
-    "booking_url": "https://travel.interpark.com/air/search/a:ICN-a:ZAG-20270805/a:ZAG-a:ICN-20270815?cabin=ECONOMY&adult=1&child=0&infant=0",
+    "gap_to_record_pct": 58.5,
+    "outbound_date": "2027-08-13",
+    "return_date": "2027-08-25",
+    "booking_url": "https://travel.interpark.com/air/search/a:ICN-a:ZAG-20270813/a:ZAG-a:ICN-20270825?cabin=ECONOMY&adult=1&child=0&infant=0",
     "lowest_confidence": "browser_verified",
     "season_months": [
       3,
@@ -513,28 +513,28 @@
     "season_grade": 2,
     "sources": {
       "google": {
-        "price": 7101700,
-        "url": "https://www.google.com/travel/flights?hl=ko&gl=KR&curr=KRW&q=Flights%20from%20Incheon%20to%20Zagreb%20August%205%202027%20to%20August%2015%202027",
-        "checked_at": "2026-12-09T09:00:01+09:00"
+        "price": 1460300,
+        "url": "https://www.google.com/travel/flights?hl=ko&gl=KR&curr=KRW&q=Flights%20from%20Incheon%20to%20Zagreb%20August%2013%202027%20to%20August%2025%202027",
+        "checked_at": "2026-12-09T15:00:01+09:00"
       },
       "interpark": {
-        "price": 1347600,
-        "url": "https://travel.interpark.com/air/search/a:ICN-a:ZAG-20270805/a:ZAG-a:ICN-20270815?cabin=ECONOMY&adult=1&child=0&infant=0",
-        "condition": "외 5개",
-        "checked_at": "2026-12-09T09:00:01+09:00"
+        "price": 1384050,
+        "url": "https://travel.interpark.com/air/search/a:ICN-a:ZAG-20270813/a:ZAG-a:ICN-20270825?cabin=ECONOMY&adult=1&child=0&infant=0",
+        "condition": "외 11개",
+        "checked_at": "2026-12-09T15:00:01+09:00"
       },
       "kayak": {
         "price": 1123727,
         "url": "https://www.kayak.co.kr/flights/ICN-ZAG/2027-06-03/2027-06-15?sort=price_a",
         "checked_at": "2026-12-07T15:00:01+09:00",
-        "failed_at": "2026-12-09T09:00:01+09:00"
+        "failed_at": "2026-12-09T15:00:01+09:00"
       }
     },
     "best_source": "interpark",
     "suspicious": false,
-    "prev_checked_price_krw": 1347600,
+    "prev_checked_price_krw": 1384050,
     "lowest_source": "google",
-    "corroborated": false,
+    "corroborated": true,
     "lowest_outbound": "2027-06-03",
     "lowest_return": "2027-06-15",
     "lowest_trip_len": 12
@@ -542,18 +542,18 @@
   "hanoi": {
     "name_ko": "하노이",
     "region": "베트남",
-    "trip_length_days": 7,
+    "trip_length_days": 5,
     "lowest_price_krw": 205015,
     "lowest_seen_at": "2026-09-09T15:00:01+09:00",
     "lowest_source_url": "https://www.kayak.co.kr/flights/ICN-HAN/2027-07-01/2027-07-06?sort=price_a",
     "lowest_travel_dates": "2027-07-01 ~ 2027-07-06 (5박)",
-    "last_checked_at": "2026-12-09T09:00:01+09:00",
+    "last_checked_at": "2026-12-09T15:00:01+09:00",
     "last_checked_price_krw": 270595,
     "last_checked_confidence": "browser_verified",
     "gap_to_record_pct": 32.0,
-    "outbound_date": "2027-06-28",
-    "return_date": "2027-07-05",
-    "booking_url": "https://www.google.com/travel/flights?hl=ko&gl=KR&curr=KRW&q=Flights%20from%20Incheon%20to%20Hanoi%20June%2028%202027%20to%20July%205%202027",
+    "outbound_date": "2027-07-01",
+    "return_date": "2027-07-06",
+    "booking_url": "https://www.google.com/travel/flights?hl=ko&gl=KR&curr=KRW&q=Flights%20from%20Incheon%20to%20Hanoi%20July%201%202027%20to%20July%206%202027",
     "lowest_confidence": "browser_verified",
     "season_months": [
       2,
@@ -574,20 +574,20 @@
     "sources": {
       "google": {
         "price": 270595,
-        "url": "https://www.google.com/travel/flights?hl=ko&gl=KR&curr=KRW&q=Flights%20from%20Incheon%20to%20Hanoi%20June%2028%202027%20to%20July%205%202027",
-        "checked_at": "2026-12-09T09:00:01+09:00"
+        "url": "https://www.google.com/travel/flights?hl=ko&gl=KR&curr=KRW&q=Flights%20from%20Incheon%20to%20Hanoi%20July%201%202027%20to%20July%206%202027",
+        "checked_at": "2026-12-09T15:00:01+09:00"
       },
       "interpark": {
-        "price": 363500,
-        "url": "https://travel.interpark.com/air/search/a:ICN-a:HAN-20270628/a:HAN-a:ICN-20270705?cabin=ECONOMY&adult=1&child=0&infant=0",
+        "price": 361100,
+        "url": "https://travel.interpark.com/air/search/a:ICN-a:HAN-20270701/a:HAN-a:ICN-20270706?cabin=ECONOMY&adult=1&child=0&infant=0",
         "condition": "외 7개",
-        "checked_at": "2026-12-09T09:00:01+09:00"
+        "checked_at": "2026-12-09T15:00:01+09:00"
       },
       "kayak": {
         "price": 358190,
         "url": "https://www.kayak.co.kr/flights/ICN-HAN/2027-09-14/2027-09-19?sort=price_a",
         "checked_at": "2026-12-07T15:00:01+09:00",
-        "failed_at": "2026-12-09T09:00:01+09:00"
+        "failed_at": "2026-12-09T15:00:01+09:00"
       }
     },
     "best_source": "google",
@@ -607,7 +607,7 @@
     "lowest_seen_at": "2026-09-09T15:00:01+09:00",
     "lowest_source_url": "https://www.kayak.co.kr/flights/ICN-SGN/2027-06-07/2027-06-14?sort=price_a",
     "lowest_travel_dates": "2027-06-07 ~ 2027-06-14 (7박)",
-    "last_checked_at": "2026-12-09T12:00:01+09:00",
+    "last_checked_at": "2026-12-09T15:00:01+09:00",
     "last_checked_price_krw": 283541,
     "last_checked_confidence": "browser_verified",
     "gap_to_record_pct": 28.6,
@@ -635,19 +635,19 @@
       "google": {
         "price": 283541,
         "url": "https://www.google.com/travel/flights?hl=ko&gl=KR&curr=KRW&q=Flights%20from%20ICN%20to%20SGN%20June%207%202027%20to%20June%2014%202027",
-        "checked_at": "2026-12-09T12:00:01+09:00"
+        "checked_at": "2026-12-09T15:00:01+09:00"
       },
       "interpark": {
-        "price": 375300,
+        "price": 372900,
         "url": "https://travel.interpark.com/air/search/a:ICN-a:SGN-20270607/a:SGN-a:ICN-20270614?cabin=ECONOMY&adult=1&child=0&infant=0",
         "condition": "외 7개",
-        "checked_at": "2026-12-09T12:00:01+09:00"
+        "checked_at": "2026-12-09T15:00:01+09:00"
       },
       "kayak": {
         "price": 266338,
         "url": "https://www.kayak.co.kr/flights/ICN-SGN/2027-06-07/2027-06-14?sort=price_a",
         "checked_at": "2026-10-23T21:00:02+09:00",
-        "failed_at": "2026-12-09T12:00:01+09:00"
+        "failed_at": "2026-12-09T15:00:01+09:00"
       }
     },
     "best_source": "google",
@@ -667,7 +667,7 @@
     "lowest_seen_at": "2026-09-09T15:00:01+09:00",
     "lowest_source_url": "https://www.kayak.co.kr/flights/ICN-DAD/2027-06-07/2027-06-14?sort=price_a",
     "lowest_travel_dates": "2027-06-07 ~ 2027-06-14 (7박)",
-    "last_checked_at": "2026-12-09T09:00:01+09:00",
+    "last_checked_at": "2026-12-09T15:00:01+09:00",
     "last_checked_price_krw": 262827,
     "last_checked_confidence": "browser_verified",
     "gap_to_record_pct": 31.1,
@@ -695,19 +695,19 @@
       "google": {
         "price": 262827,
         "url": "https://www.google.com/travel/flights?hl=ko&gl=KR&curr=KRW&q=Flights%20from%20ICN%20to%20DAD%20June%207%202027%20to%20June%2014%202027",
-        "checked_at": "2026-12-09T09:00:01+09:00"
+        "checked_at": "2026-12-09T15:00:01+09:00"
       },
       "interpark": {
         "price": 327400,
         "url": "https://travel.interpark.com/air/search/a:ICN-a:DAD-20270607/a:DAD-a:ICN-20270614?cabin=ECONOMY&adult=1&child=0&infant=0",
         "condition": "외 7개",
-        "checked_at": "2026-12-09T09:00:01+09:00"
+        "checked_at": "2026-12-09T15:00:01+09:00"
       },
       "kayak": {
         "price": 244082,
         "url": "https://www.kayak.co.kr/flights/ICN-DAD/2027-06-07/2027-06-14?sort=price_a",
         "checked_at": "2026-10-23T21:00:02+09:00",
-        "failed_at": "2026-12-09T09:00:01+09:00"
+        "failed_at": "2026-12-09T15:00:01+09:00"
       }
     },
     "best_source": "google",
@@ -727,13 +727,13 @@
     "lowest_seen_at": "2026-09-05T09:00:01+09:00",
     "lowest_source_url": "https://www.kayak.co.kr/flights/ICN-CGK/2027-06-21/2027-06-25?sort=price_a",
     "lowest_travel_dates": "2027-06-21 ~ 2027-06-25 (4박)",
-    "last_checked_at": "2026-12-09T09:00:01+09:00",
-    "last_checked_price_krw": 419139,
+    "last_checked_at": "2026-12-09T15:00:01+09:00",
+    "last_checked_price_krw": 434139,
     "last_checked_confidence": "browser_verified",
-    "gap_to_record_pct": 14.1,
-    "outbound_date": "2027-09-01",
-    "return_date": "2027-09-08",
-    "booking_url": "https://www.google.com/travel/flights?hl=ko&gl=KR&curr=KRW&q=Flights%20from%20Incheon%20to%20Jakarta%20September%201%202027%20to%20September%208%202027",
+    "gap_to_record_pct": 18.2,
+    "outbound_date": "2027-07-21",
+    "return_date": "2027-07-28",
+    "booking_url": "https://www.google.com/travel/flights?hl=ko&gl=KR&curr=KRW&q=Flights%20from%20Incheon%20to%20Jakarta%20July%2021%202027%20to%20July%2028%202027",
     "lowest_confidence": "browser_verified",
     "season_months": [
       3,
@@ -753,26 +753,26 @@
     "season_grade": 1,
     "sources": {
       "google": {
-        "price": 419139,
-        "url": "https://www.google.com/travel/flights?hl=ko&gl=KR&curr=KRW&q=Flights%20from%20Incheon%20to%20Jakarta%20September%201%202027%20to%20September%208%202027",
-        "checked_at": "2026-12-09T09:00:01+09:00"
+        "price": 434139,
+        "url": "https://www.google.com/travel/flights?hl=ko&gl=KR&curr=KRW&q=Flights%20from%20Incheon%20to%20Jakarta%20July%2021%202027%20to%20July%2028%202027",
+        "checked_at": "2026-12-09T15:00:01+09:00"
       },
       "interpark": {
-        "price": 453000,
-        "url": "https://travel.interpark.com/air/search/a:ICN-a:CGK-20270901/a:CGK-a:ICN-20270908?cabin=ECONOMY&adult=1&child=0&infant=0",
-        "condition": "외 8개",
-        "checked_at": "2026-12-09T09:00:01+09:00"
+        "price": 512500,
+        "url": "https://travel.interpark.com/air/search/a:ICN-a:CGK-20270721/a:CGK-a:ICN-20270728?cabin=ECONOMY&adult=1&child=0&infant=0",
+        "condition": "외 11개",
+        "checked_at": "2026-12-09T15:00:01+09:00"
       },
       "kayak": {
         "price": 421200,
         "url": "https://www.kayak.co.kr/flights/ICN-CGK/2027-06-21/2027-06-25?sort=price_a",
         "checked_at": "2026-10-23T21:00:02+09:00",
-        "failed_at": "2026-12-09T09:00:01+09:00"
+        "failed_at": "2026-12-09T15:00:01+09:00"
       }
     },
     "best_source": "google",
     "suspicious": false,
-    "prev_checked_price_krw": 419139,
+    "prev_checked_price_krw": 434139,
     "lowest_source": "kayak",
     "lowest_outbound": "2027-06-21",
     "lowest_return": "2027-06-25",
@@ -787,13 +787,13 @@
     "lowest_seen_at": "2026-09-29T21:00:01+09:00",
     "lowest_source_url": "https://www.kayak.co.kr/flights/ICN-DPS/2027-06-24/2027-06-28?sort=price_a",
     "lowest_travel_dates": "2027-06-24 ~ 2027-06-28 (4박)",
-    "last_checked_at": "2026-12-09T09:00:01+09:00",
-    "last_checked_price_krw": 445865,
+    "last_checked_at": "2026-12-09T15:00:01+09:00",
+    "last_checked_price_krw": 492360,
     "last_checked_confidence": "browser_verified",
-    "gap_to_record_pct": 24.1,
-    "outbound_date": "2027-09-01",
-    "return_date": "2027-09-08",
-    "booking_url": "https://www.google.com/travel/flights?hl=ko&gl=KR&curr=KRW&q=Flights%20from%20ICN%20to%20DPS%20September%201%202027%20to%20September%208%202027",
+    "gap_to_record_pct": 37.1,
+    "outbound_date": "2027-07-21",
+    "return_date": "2027-07-28",
+    "booking_url": "https://www.google.com/travel/flights?hl=ko&gl=KR&curr=KRW&q=Flights%20from%20ICN%20to%20DPS%20July%2021%202027%20to%20July%2028%202027",
     "lowest_confidence": "browser_verified",
     "season_months": [
       3,
@@ -813,26 +813,26 @@
     "season_grade": 1,
     "sources": {
       "google": {
-        "price": 445865,
-        "url": "https://www.google.com/travel/flights?hl=ko&gl=KR&curr=KRW&q=Flights%20from%20ICN%20to%20DPS%20September%201%202027%20to%20September%208%202027",
-        "checked_at": "2026-12-09T09:00:01+09:00"
+        "price": 492360,
+        "url": "https://www.google.com/travel/flights?hl=ko&gl=KR&curr=KRW&q=Flights%20from%20ICN%20to%20DPS%20July%2021%202027%20to%20July%2028%202027",
+        "checked_at": "2026-12-09T15:00:01+09:00"
       },
       "interpark": {
-        "price": 457700,
-        "url": "https://travel.interpark.com/air/search/a:ICN-a:DPS-20270901/a:DPS-a:ICN-20270908?cabin=ECONOMY&adult=1&child=0&infant=0",
-        "condition": "외 8개",
-        "checked_at": "2026-12-09T09:00:01+09:00"
+        "price": 655200,
+        "url": "https://travel.interpark.com/air/search/a:ICN-a:DPS-20270721/a:DPS-a:ICN-20270728?cabin=ECONOMY&adult=1&child=0&infant=0",
+        "condition": "외 12개",
+        "checked_at": "2026-12-09T15:00:01+09:00"
       },
       "kayak": {
         "price": 392875,
         "url": "https://www.kayak.co.kr/flights/ICN-DPS/2027-06-24/2027-06-28?sort=price_a",
         "checked_at": "2026-10-23T21:00:02+09:00",
-        "failed_at": "2026-12-09T09:00:01+09:00"
+        "failed_at": "2026-12-09T15:00:01+09:00"
       }
     },
     "best_source": "google",
     "suspicious": false,
-    "prev_checked_price_krw": 445865,
+    "prev_checked_price_krw": 492360,
     "lowest_source": "kayak",
     "corroborated": true,
     "lowest_outbound": "2027-06-24",
@@ -847,13 +847,13 @@
     "lowest_seen_at": "2026-10-08T21:00:01+09:00",
     "lowest_source_url": "https://www.google.com/travel/flights?hl=ko&gl=KR&curr=KRW&q=Flights%20from%20Incheon%20to%20Manila%20June%2012%202027%20to%20June%2018%202027",
     "lowest_travel_dates": "2027-06-12 ~ 2027-06-18 (6박)",
-    "last_checked_at": "2026-12-09T12:00:01+09:00",
-    "last_checked_price_krw": 221798,
+    "last_checked_at": "2026-12-09T15:00:01+09:00",
+    "last_checked_price_krw": 269190,
     "last_checked_confidence": "browser_verified",
-    "gap_to_record_pct": 10.2,
-    "outbound_date": "2027-07-12",
-    "return_date": "2027-07-18",
-    "booking_url": "https://www.google.com/travel/flights?hl=ko&gl=KR&curr=KRW&q=Flights%20from%20Incheon%20to%20Manila%20July%2012%202027%20to%20July%2018%202027",
+    "gap_to_record_pct": 33.7,
+    "outbound_date": "2027-06-12",
+    "return_date": "2027-06-18",
+    "booking_url": "https://www.google.com/travel/flights?hl=ko&gl=KR&curr=KRW&q=Flights%20from%20Incheon%20to%20Manila%20June%2012%202027%20to%20June%2018%202027",
     "lowest_confidence": "browser_verified",
     "season_months": [
       1,
@@ -873,26 +873,26 @@
     "season_grade": 3,
     "sources": {
       "google": {
-        "price": 221798,
-        "url": "https://www.google.com/travel/flights?hl=ko&gl=KR&curr=KRW&q=Flights%20from%20Incheon%20to%20Manila%20July%2012%202027%20to%20July%2018%202027",
-        "checked_at": "2026-12-09T12:00:01+09:00"
+        "price": 269190,
+        "url": "https://www.google.com/travel/flights?hl=ko&gl=KR&curr=KRW&q=Flights%20from%20Incheon%20to%20Manila%20June%2012%202027%20to%20June%2018%202027",
+        "checked_at": "2026-12-09T15:00:01+09:00"
       },
       "interpark": {
         "price": 324200,
-        "url": "https://travel.interpark.com/air/search/a:ICN-a:MNL-20270712/a:MNL-a:ICN-20270718?cabin=ECONOMY&adult=1&child=0&infant=0",
+        "url": "https://travel.interpark.com/air/search/a:ICN-a:MNL-20270612/a:MNL-a:ICN-20270618?cabin=ECONOMY&adult=1&child=0&infant=0",
         "condition": "외 8개",
-        "checked_at": "2026-12-09T12:00:01+09:00"
+        "checked_at": "2026-12-09T15:00:01+09:00"
       },
       "kayak": {
         "price": 324000,
         "url": "https://www.kayak.co.kr/flights/ICN-MNL/2027-06-12/2027-06-18?sort=price_a",
         "checked_at": "2026-10-23T21:00:02+09:00",
-        "failed_at": "2026-12-09T12:00:01+09:00"
+        "failed_at": "2026-12-09T15:00:01+09:00"
       }
     },
     "best_source": "google",
     "suspicious": false,
-    "prev_checked_price_krw": 221798,
+    "prev_checked_price_krw": 269190,
     "corroborated": true,
     "lowest_source": "google",
     "lowest_outbound": "2027-06-12",
@@ -907,8 +907,8 @@
     "lowest_seen_at": "2026-10-09T00:00:01+09:00",
     "lowest_source_url": "https://www.google.com/travel/flights?hl=ko&gl=KR&curr=KRW&q=Flights%20from%20ICN%20to%20CEB%20June%2025%202027%20to%20June%2029%202027",
     "lowest_travel_dates": "2027-06-25 ~ 2027-06-29 (4박)",
-    "last_checked_at": "2026-12-09T12:00:01+09:00",
-    "last_checked_price_krw": 272987,
+    "last_checked_at": "2026-12-09T15:00:01+09:00",
+    "last_checked_price_krw": 272980,
     "last_checked_confidence": "browser_verified",
     "gap_to_record_pct": 23.5,
     "outbound_date": "2027-06-25",
@@ -933,26 +933,26 @@
     "season_grade": 3,
     "sources": {
       "google": {
-        "price": 272987,
+        "price": 272980,
         "url": "https://www.google.com/travel/flights?hl=ko&gl=KR&curr=KRW&q=Flights%20from%20ICN%20to%20CEB%20June%2025%202027%20to%20June%2029%202027",
-        "checked_at": "2026-12-09T12:00:01+09:00"
+        "checked_at": "2026-12-09T15:00:01+09:00"
       },
       "interpark": {
         "price": 422000,
         "url": "https://travel.interpark.com/air/search/a:ICN-a:CEB-20270625/a:CEB-a:ICN-20270629?cabin=ECONOMY&adult=1&child=0&infant=0",
         "condition": "외 8개",
-        "checked_at": "2026-12-09T12:00:01+09:00"
+        "checked_at": "2026-12-09T15:00:01+09:00"
       },
       "kayak": {
         "price": 370059,
         "url": "https://www.kayak.co.kr/flights/ICN-CEB/2027-06-25/2027-06-29?sort=price_a",
         "checked_at": "2026-12-07T15:00:01+09:00",
-        "failed_at": "2026-12-09T12:00:01+09:00"
+        "failed_at": "2026-12-09T15:00:01+09:00"
       }
     },
     "best_source": "google",
     "suspicious": false,
-    "prev_checked_price_krw": 272987,
+    "prev_checked_price_krw": 272980,
     "lowest_source": "google",
     "corroborated": true,
     "lowest_outbound": "2027-06-25",
@@ -962,18 +962,18 @@
   "okinawa": {
     "name_ko": "오키나와/나하",
     "region": "일본",
-    "trip_length_days": 5,
+    "trip_length_days": 7,
     "lowest_price_krw": 254600,
     "lowest_seen_at": "2026-09-16T18:00:01+09:00",
     "lowest_source_url": "https://www.kayak.co.kr/flights/ICN-OKA/2027-06-18/2027-06-22?sort=price_a",
     "lowest_travel_dates": "2027-06-18 ~ 2027-06-22 (4박)",
-    "last_checked_at": "2026-12-09T12:00:01+09:00",
-    "last_checked_price_krw": 431490,
+    "last_checked_at": "2026-12-09T15:00:01+09:00",
+    "last_checked_price_krw": 432500,
     "last_checked_confidence": "browser_verified",
-    "gap_to_record_pct": 69.5,
-    "outbound_date": "2027-09-24",
-    "return_date": "2027-09-29",
-    "booking_url": "https://travel.interpark.com/air/search/a:ICN-a:OKA-20270924/a:OKA-a:ICN-20270929?cabin=ECONOMY&adult=1&child=0&infant=0",
+    "gap_to_record_pct": 69.9,
+    "outbound_date": "2027-10-21",
+    "return_date": "2027-10-28",
+    "booking_url": "https://travel.interpark.com/air/search/a:ICN-a:OKA-20271021/a:OKA-a:ICN-20271028?cabin=ECONOMY&adult=1&child=0&infant=0",
     "lowest_confidence": "browser_verified",
     "season_months": [
       3,
@@ -990,29 +990,29 @@
       2
     ],
     "season_note": "4~6월·10~11월 최적, 8~9월 태풍 성수기",
-    "season_grade": 3,
+    "season_grade": 1,
     "sources": {
       "google": {
-        "price": 454127,
-        "url": "https://www.google.com/travel/flights?hl=ko&gl=KR&curr=KRW&q=Flights%20from%20Incheon%20to%20Okinawa%20September%2024%202027%20to%20September%2029%202027",
-        "checked_at": "2026-12-09T12:00:01+09:00"
+        "price": 469956,
+        "url": "https://www.google.com/travel/flights?hl=ko&gl=KR&curr=KRW&q=Flights%20from%20Incheon%20to%20Okinawa%20October%2021%202027%20to%20October%2028%202027",
+        "checked_at": "2026-12-09T15:00:01+09:00"
       },
       "interpark": {
-        "price": 431490,
-        "url": "https://travel.interpark.com/air/search/a:ICN-a:OKA-20270924/a:OKA-a:ICN-20270929?cabin=ECONOMY&adult=1&child=0&infant=0",
+        "price": 432500,
+        "url": "https://travel.interpark.com/air/search/a:ICN-a:OKA-20271021/a:OKA-a:ICN-20271028?cabin=ECONOMY&adult=1&child=0&infant=0",
         "condition": "외 11개",
-        "checked_at": "2026-12-09T12:00:01+09:00"
+        "checked_at": "2026-12-09T15:00:01+09:00"
       },
       "kayak": {
         "price": 466700,
         "url": "https://www.kayak.co.kr/flights/ICN-OKA/2027-06-18/2027-06-22?sort=price_a",
         "checked_at": "2026-10-23T21:00:02+09:00",
-        "failed_at": "2026-12-09T12:00:01+09:00"
+        "failed_at": "2026-12-09T15:00:01+09:00"
       }
     },
     "best_source": "interpark",
     "suspicious": false,
-    "prev_checked_price_krw": 431490,
+    "prev_checked_price_krw": 432500,
     "lowest_source": "kayak",
     "lowest_outbound": "2027-06-18",
     "lowest_return": "2027-06-22",
@@ -1022,12 +1022,12 @@
   "tbilisi": {
     "name_ko": "트빌리시(조지아)",
     "region": "조지아",
-    "trip_length_days": 14,
-    "outbound_date": "2027-09-13",
-    "return_date": "2027-09-27",
-    "booking_url": "https://www.google.com/travel/flights?hl=ko&gl=KR&curr=KRW&q=Flights%20from%20Incheon%20to%20Tbilisi%20September%2013%202027%20to%20September%2027%202027",
-    "last_checked_at": "2026-12-09T09:00:01+09:00",
-    "last_checked_price_krw": 1072700,
+    "trip_length_days": 11,
+    "outbound_date": "2027-06-03",
+    "return_date": "2027-06-14",
+    "booking_url": "https://www.google.com/travel/flights?hl=ko&gl=KR&curr=KRW&q=Flights%20from%20Incheon%20to%20Tbilisi%20June%203%202027%20to%20June%2014%202027",
+    "last_checked_at": "2026-12-09T15:00:01+09:00",
+    "last_checked_price_krw": 979100,
     "last_checked_confidence": "browser_verified",
     "season_months": [
       3,
@@ -1050,29 +1050,29 @@
     "lowest_source_url": "https://www.google.com/travel/flights?hl=ko&gl=KR&curr=KRW&q=Flights%20from%20Incheon%20to%20Tbilisi%20June%203%202027%20to%20June%2014%202027",
     "lowest_travel_dates": "2027-06-03 ~ 2027-06-14 (11박)",
     "lowest_confidence": "browser_verified",
-    "gap_to_record_pct": 24.3,
+    "gap_to_record_pct": 13.4,
     "sources": {
       "google": {
-        "price": 1072700,
-        "url": "https://www.google.com/travel/flights?hl=ko&gl=KR&curr=KRW&q=Flights%20from%20Incheon%20to%20Tbilisi%20September%2013%202027%20to%20September%2027%202027",
-        "checked_at": "2026-12-09T09:00:01+09:00"
+        "price": 979100,
+        "url": "https://www.google.com/travel/flights?hl=ko&gl=KR&curr=KRW&q=Flights%20from%20Incheon%20to%20Tbilisi%20June%203%202027%20to%20June%2014%202027",
+        "checked_at": "2026-12-09T15:00:01+09:00"
       },
       "interpark": {
-        "price": 1217700,
-        "url": "https://travel.interpark.com/air/search/a:ICN-a:TBS-20270913/a:TBS-a:ICN-20270927?cabin=ECONOMY&adult=1&child=0&infant=0",
+        "price": 1220300,
+        "url": "https://travel.interpark.com/air/search/a:ICN-a:TBS-20270603/a:TBS-a:ICN-20270614?cabin=ECONOMY&adult=1&child=0&infant=0",
         "condition": "외 10개",
-        "checked_at": "2026-12-09T09:00:01+09:00"
+        "checked_at": "2026-12-09T15:00:01+09:00"
       },
       "kayak": {
         "price": 1120730,
         "url": "https://www.kayak.co.kr/flights/ICN-TBS/2027-06-27/2027-07-10?sort=price_a",
         "checked_at": "2026-12-07T15:00:01+09:00",
-        "failed_at": "2026-12-09T09:00:01+09:00"
+        "failed_at": "2026-12-09T15:00:01+09:00"
       }
     },
     "best_source": "google",
     "suspicious": false,
-    "prev_checked_price_krw": 1072700,
+    "prev_checked_price_krw": 979100,
     "lowest_source": "google",
     "corroborated": true,
     "lowest_outbound": "2027-06-03",
@@ -1082,12 +1082,12 @@
   "batam": {
     "name_ko": "바탐",
     "region": "인도네시아",
-    "trip_length_days": 5,
-    "outbound_date": "2027-10-29",
-    "return_date": "2027-11-03",
-    "booking_url": "https://travel.interpark.com/air/search/a:ICN-a:BTH-20271029/a:BTH-a:ICN-20271103?cabin=ECONOMY&adult=1&child=0&infant=0",
-    "last_checked_at": "2026-12-09T12:00:01+09:00",
-    "last_checked_price_krw": 1107500,
+    "trip_length_days": 7,
+    "outbound_date": "2027-06-10",
+    "return_date": "2027-06-17",
+    "booking_url": "https://travel.interpark.com/air/search/a:ICN-a:BTH-20270610/a:BTH-a:ICN-20270617?cabin=ECONOMY&adult=1&child=0&infant=0",
+    "last_checked_at": "2026-12-09T15:00:01+09:00",
+    "last_checked_price_krw": 900200,
     "last_checked_confidence": "browser_verified",
     "season_months": [
       3,
@@ -1104,35 +1104,35 @@
       3
     ],
     "season_note": "5~9월 상대적 건기, 11~2월 북동몬순 우기",
-    "season_grade": 2,
+    "season_grade": 1,
     "lowest_price_krw": 521700,
     "lowest_seen_at": "2026-09-20T15:00:01+09:00",
     "lowest_source_url": "https://www.kayak.co.kr/flights/ICN-BTH/2027-06-10/2027-06-17?sort=price_a",
     "lowest_travel_dates": "2027-06-10 ~ 2027-06-17 (7박)",
     "lowest_confidence": "browser_verified",
-    "gap_to_record_pct": 112.3,
+    "gap_to_record_pct": 72.6,
     "sources": {
       "google": {
-        "price": 1309700,
-        "url": "https://www.google.com/travel/flights?hl=ko&gl=KR&curr=KRW&q=Flights%20from%20ICN%20to%20BTH%20October%2029%202027%20to%20November%203%202027",
-        "checked_at": "2026-12-09T12:00:01+09:00"
+        "price": 1409700,
+        "url": "https://www.google.com/travel/flights?hl=ko&gl=KR&curr=KRW&q=Flights%20from%20ICN%20to%20BTH%20June%2010%202027%20to%20June%2017%202027",
+        "checked_at": "2026-12-09T15:00:01+09:00"
       },
       "interpark": {
-        "price": 1107500,
-        "url": "https://travel.interpark.com/air/search/a:ICN-a:BTH-20271029/a:BTH-a:ICN-20271103?cabin=ECONOMY&adult=1&child=0&infant=0",
+        "price": 900200,
+        "url": "https://travel.interpark.com/air/search/a:ICN-a:BTH-20270610/a:BTH-a:ICN-20270617?cabin=ECONOMY&adult=1&child=0&infant=0",
         "condition": "외 10개",
-        "checked_at": "2026-12-09T12:00:01+09:00"
+        "checked_at": "2026-12-09T15:00:01+09:00"
       },
       "kayak": {
         "price": 896100,
         "url": "https://www.kayak.co.kr/flights/ICN-BTH/2027-09-10/2027-09-16?sort=price_a",
         "checked_at": "2026-10-23T18:00:02+09:00",
-        "failed_at": "2026-12-09T12:00:01+09:00"
+        "failed_at": "2026-12-09T15:00:01+09:00"
       }
     },
     "best_source": "interpark",
     "suspicious": false,
-    "prev_checked_price_krw": 1107500,
+    "prev_checked_price_krw": 900200,
     "lowest_source": "kayak",
     "corroborated": true,
     "lowest_outbound": "2027-06-10",
@@ -1202,12 +1202,12 @@
   "barcelona": {
     "name_ko": "바르셀로나",
     "region": "남유럽",
-    "trip_length_days": 14,
-    "outbound_date": "2027-09-13",
-    "return_date": "2027-09-27",
-    "booking_url": "https://travel.interpark.com/air/search/a:ICN-a:BCN-20270913/a:BCN-a:ICN-20270927?cabin=ECONOMY&adult=1&child=0&infant=0",
-    "last_checked_at": "2026-12-09T09:00:01+09:00",
-    "last_checked_price_krw": 1099200,
+    "trip_length_days": 10,
+    "outbound_date": "2027-06-13",
+    "return_date": "2027-06-23",
+    "booking_url": "https://www.google.com/travel/flights?hl=ko&gl=KR&curr=KRW&q=Flights%20from%20ICN%20to%20BCN%20June%2013%202027%20to%20June%2023%202027",
+    "last_checked_at": "2026-12-09T15:00:01+09:00",
+    "last_checked_price_krw": 808600,
     "last_checked_confidence": "browser_verified",
     "season_months": [
       3,
@@ -1230,29 +1230,29 @@
     "lowest_source_url": "https://www.kayak.co.kr/flights/ICN-BCN/2027-06-13/2027-06-23?sort=price_a",
     "lowest_travel_dates": "2027-06-13 ~ 2027-06-23 (10박)",
     "lowest_confidence": "browser_verified",
-    "gap_to_record_pct": 40.1,
+    "gap_to_record_pct": 3.1,
     "sources": {
       "google": {
-        "price": 1271100,
-        "url": "https://www.google.com/travel/flights?hl=ko&gl=KR&curr=KRW&q=Flights%20from%20ICN%20to%20BCN%20September%2013%202027%20to%20September%2027%202027",
-        "checked_at": "2026-12-09T09:00:01+09:00"
+        "price": 808600,
+        "url": "https://www.google.com/travel/flights?hl=ko&gl=KR&curr=KRW&q=Flights%20from%20ICN%20to%20BCN%20June%2013%202027%20to%20June%2023%202027",
+        "checked_at": "2026-12-09T15:00:01+09:00"
       },
       "interpark": {
         "price": 1099200,
-        "url": "https://travel.interpark.com/air/search/a:ICN-a:BCN-20270913/a:BCN-a:ICN-20270927?cabin=ECONOMY&adult=1&child=0&infant=0",
+        "url": "https://travel.interpark.com/air/search/a:ICN-a:BCN-20270613/a:BCN-a:ICN-20270623?cabin=ECONOMY&adult=1&child=0&infant=0",
         "condition": "외 10개",
-        "checked_at": "2026-12-09T09:00:01+09:00"
+        "checked_at": "2026-12-09T15:00:01+09:00"
       },
       "kayak": {
         "price": 784500,
         "url": "https://www.kayak.co.kr/flights/ICN-BCN/2027-06-13/2027-06-23?sort=price_a",
         "checked_at": "2026-12-07T15:00:01+09:00",
-        "failed_at": "2026-12-09T09:00:01+09:00"
+        "failed_at": "2026-12-09T15:00:01+09:00"
       }
     },
-    "best_source": "interpark",
+    "best_source": "google",
     "suspicious": false,
-    "prev_checked_price_krw": 1099200,
+    "prev_checked_price_krw": 808600,
     "lowest_source": "kayak",
     "corroborated": true,
     "lowest_outbound": "2027-06-13",
@@ -1266,7 +1266,7 @@
     "outbound_date": "2027-06-03",
     "return_date": "2027-06-15",
     "booking_url": "https://www.google.com/travel/flights?hl=ko&gl=KR&curr=KRW&q=Flights%20from%20ICN%20to%20ATH%20June%203%202027%20to%20June%2015%202027",
-    "last_checked_at": "2026-12-09T09:00:01+09:00",
+    "last_checked_at": "2026-12-09T15:00:01+09:00",
     "last_checked_price_krw": 938400,
     "last_checked_confidence": "browser_verified",
     "season_months": [
@@ -1295,19 +1295,19 @@
       "google": {
         "price": 938400,
         "url": "https://www.google.com/travel/flights?hl=ko&gl=KR&curr=KRW&q=Flights%20from%20ICN%20to%20ATH%20June%203%202027%20to%20June%2015%202027",
-        "checked_at": "2026-12-09T09:00:01+09:00"
+        "checked_at": "2026-12-09T15:00:01+09:00"
       },
       "interpark": {
         "price": 956800,
         "url": "https://travel.interpark.com/air/search/a:ICN-a:ATH-20270603/a:ATH-a:ICN-20270615?cabin=ECONOMY&adult=1&child=0&infant=0",
         "condition": "외 6개",
-        "checked_at": "2026-12-09T09:00:01+09:00"
+        "checked_at": "2026-12-09T15:00:01+09:00"
       },
       "kayak": {
         "price": 977500,
         "url": "https://www.kayak.co.kr/flights/ICN-ATH/2027-06-03/2027-06-15?sort=price_a",
         "checked_at": "2026-12-07T15:00:01+09:00",
-        "failed_at": "2026-12-09T09:00:01+09:00"
+        "failed_at": "2026-12-09T15:00:01+09:00"
       }
     },
     "best_source": "google",
@@ -1326,7 +1326,7 @@
     "outbound_date": "2027-06-18",
     "return_date": "2027-06-24",
     "booking_url": "https://www.google.com/travel/flights?hl=ko&gl=KR&curr=KRW&q=Flights%20from%20ICN%20to%20DXB%20June%2018%202027%20to%20June%2024%202027",
-    "last_checked_at": "2026-12-09T09:00:01+09:00",
+    "last_checked_at": "2026-12-09T15:00:01+09:00",
     "last_checked_price_krw": 774900,
     "last_checked_confidence": "browser_verified",
     "season_months": [
@@ -1355,19 +1355,19 @@
       "google": {
         "price": 774900,
         "url": "https://www.google.com/travel/flights?hl=ko&gl=KR&curr=KRW&q=Flights%20from%20ICN%20to%20DXB%20June%2018%202027%20to%20June%2024%202027",
-        "checked_at": "2026-12-09T09:00:01+09:00"
+        "checked_at": "2026-12-09T15:00:01+09:00"
       },
       "interpark": {
         "price": 937600,
         "url": "https://travel.interpark.com/air/search/a:ICN-a:DXB-20270618/a:DXB-a:ICN-20270624?cabin=ECONOMY&adult=1&child=0&infant=0",
         "condition": "외 8개",
-        "checked_at": "2026-12-09T09:00:01+09:00"
+        "checked_at": "2026-12-09T15:00:01+09:00"
       },
       "kayak": {
         "price": 969824,
         "url": "https://www.kayak.co.kr/flights/ICN-DXB/2027-06-18/2027-06-24?sort=price_a",
         "checked_at": "2026-10-23T21:00:02+09:00",
-        "failed_at": "2026-12-09T09:00:01+09:00"
+        "failed_at": "2026-12-09T15:00:01+09:00"
       }
     },
     "best_source": "google",
@@ -1386,7 +1386,7 @@
     "outbound_date": "2027-07-07",
     "return_date": "2027-07-13",
     "booking_url": "https://travel.interpark.com/air/search/a:ICN-a:MLE-20270707/a:MLE-a:ICN-20270713?cabin=ECONOMY&adult=1&child=0&infant=0",
-    "last_checked_at": "2026-12-09T12:00:01+09:00",
+    "last_checked_at": "2026-12-09T15:00:01+09:00",
     "last_checked_price_krw": 1078000,
     "last_checked_confidence": "browser_verified",
     "season_months": [
@@ -1413,21 +1413,21 @@
     "gap_to_record_pct": 35.3,
     "sources": {
       "google": {
-        "price": 1084300,
+        "price": 1208200,
         "url": "https://www.google.com/travel/flights?hl=ko&gl=KR&curr=KRW&q=Flights%20from%20ICN%20to%20MLE%20July%207%202027%20to%20July%2013%202027",
-        "checked_at": "2026-12-09T12:00:01+09:00"
+        "checked_at": "2026-12-09T15:00:01+09:00"
       },
       "interpark": {
         "price": 1078000,
         "url": "https://travel.interpark.com/air/search/a:ICN-a:MLE-20270707/a:MLE-a:ICN-20270713?cabin=ECONOMY&adult=1&child=0&infant=0",
         "condition": "외 8개",
-        "checked_at": "2026-12-09T12:00:01+09:00"
+        "checked_at": "2026-12-09T15:00:01+09:00"
       },
       "kayak": {
         "price": 802512,
         "url": "https://www.kayak.co.kr/flights/ICN-MLE/2027-07-07/2027-07-13?sort=price_a",
         "checked_at": "2026-12-07T15:00:01+09:00",
-        "failed_at": "2026-12-09T12:00:01+09:00"
+        "failed_at": "2026-12-09T15:00:01+09:00"
       }
     },
     "best_source": "interpark",
@@ -1446,7 +1446,7 @@
     "outbound_date": "2027-07-07",
     "return_date": "2027-07-11",
     "booking_url": "https://www.google.com/travel/flights?hl=ko&gl=KR&curr=KRW&q=Flights%20from%20ICN%20to%20HKT%20July%207%202027%20to%20July%2011%202027",
-    "last_checked_at": "2026-12-09T12:00:01+09:00",
+    "last_checked_at": "2026-12-09T15:00:01+09:00",
     "last_checked_price_krw": 404323,
     "last_checked_confidence": "browser_verified",
     "season_months": [
@@ -1475,19 +1475,19 @@
       "google": {
         "price": 404323,
         "url": "https://www.google.com/travel/flights?hl=ko&gl=KR&curr=KRW&q=Flights%20from%20ICN%20to%20HKT%20July%207%202027%20to%20July%2011%202027",
-        "checked_at": "2026-12-09T12:00:01+09:00"
+        "checked_at": "2026-12-09T15:00:01+09:00"
       },
       "interpark": {
         "price": 457100,
         "url": "https://travel.interpark.com/air/search/a:ICN-a:HKT-20270707/a:HKT-a:ICN-20270711?cabin=ECONOMY&adult=1&child=0&infant=0",
         "condition": "외 8개",
-        "checked_at": "2026-12-09T12:00:01+09:00"
+        "checked_at": "2026-12-09T15:00:01+09:00"
       },
       "kayak": {
         "price": 448869,
         "url": "https://www.kayak.co.kr/flights/ICN-HKT/2027-07-07/2027-07-11?sort=price_a",
         "checked_at": "2026-10-23T21:00:02+09:00",
-        "failed_at": "2026-12-09T12:00:01+09:00"
+        "failed_at": "2026-12-09T15:00:01+09:00"
       }
     },
     "best_source": "google",
@@ -1502,12 +1502,12 @@
   "krabi": {
     "name_ko": "끄라비",
     "region": "태국",
-    "trip_length_days": 7,
-    "outbound_date": "2027-08-28",
-    "return_date": "2027-09-04",
-    "booking_url": "https://www.google.com/travel/flights?hl=ko&gl=KR&curr=KRW&q=Flights%20from%20ICN%20to%20KBV%20August%2028%202027%20to%20September%204%202027",
-    "last_checked_at": "2026-12-09T09:00:01+09:00",
-    "last_checked_price_krw": 444013,
+    "trip_length_days": 5,
+    "outbound_date": "2027-09-08",
+    "return_date": "2027-09-13",
+    "booking_url": "https://www.google.com/travel/flights?hl=ko&gl=KR&curr=KRW&q=Flights%20from%20ICN%20to%20KBV%20September%208%202027%20to%20September%2013%202027",
+    "last_checked_at": "2026-12-09T15:00:01+09:00",
+    "last_checked_price_krw": 370672,
     "last_checked_confidence": "browser_verified",
     "season_months": [
       1,
@@ -1530,31 +1530,31 @@
     "lowest_source_url": "https://www.kayak.co.kr/flights/ICN-KBV/2027-06-09/2027-06-14?sort=price_a",
     "lowest_travel_dates": "2027-06-09 ~ 2027-06-14 (5박)",
     "lowest_confidence": "browser_verified",
-    "gap_to_record_pct": 26.5,
+    "gap_to_record_pct": 5.6,
     "sources": {
       "google": {
-        "price": 444013,
-        "url": "https://www.google.com/travel/flights?hl=ko&gl=KR&curr=KRW&q=Flights%20from%20ICN%20to%20KBV%20August%2028%202027%20to%20September%204%202027",
-        "checked_at": "2026-12-09T09:00:01+09:00"
+        "price": 370672,
+        "url": "https://www.google.com/travel/flights?hl=ko&gl=KR&curr=KRW&q=Flights%20from%20ICN%20to%20KBV%20September%208%202027%20to%20September%2013%202027",
+        "checked_at": "2026-12-09T15:00:01+09:00"
       },
       "interpark": {
-        "price": 490900,
-        "url": "https://travel.interpark.com/air/search/a:ICN-a:KBV-20270828/a:KBV-a:ICN-20270904?cabin=ECONOMY&adult=1&child=0&infant=0",
+        "price": 722400,
+        "url": "https://travel.interpark.com/air/search/a:ICN-a:KBV-20270908/a:KBV-a:ICN-20270913?cabin=ECONOMY&adult=1&child=0&infant=0",
         "condition": "외 10개",
-        "checked_at": "2026-12-09T09:00:01+09:00"
+        "checked_at": "2026-12-09T15:00:01+09:00"
       },
       "kayak": {
         "price": 461798,
         "url": "https://www.kayak.co.kr/flights/ICN-KBV/2027-09-04/2027-09-11?sort=price_a",
         "checked_at": "2026-12-07T15:00:01+09:00",
-        "failed_at": "2026-12-09T09:00:01+09:00"
+        "failed_at": "2026-12-09T15:00:01+09:00"
       }
     },
     "best_source": "google",
     "suspicious": false,
-    "prev_checked_price_krw": 444013,
+    "prev_checked_price_krw": 370672,
     "lowest_source": "kayak",
-    "corroborated": true,
+    "corroborated": false,
     "lowest_outbound": "2027-06-09",
     "lowest_return": "2027-06-14",
     "lowest_trip_len": 5
@@ -1566,7 +1566,7 @@
     "outbound_date": "2027-06-12",
     "return_date": "2027-06-17",
     "booking_url": "https://www.google.com/travel/flights?hl=ko&gl=KR&curr=KRW&q=Flights%20from%20ICN%20to%20BKI%20June%2012%202027%20to%20June%2017%202027",
-    "last_checked_at": "2026-12-09T12:00:01+09:00",
+    "last_checked_at": "2026-12-09T15:00:01+09:00",
     "last_checked_price_krw": 411692,
     "last_checked_confidence": "browser_verified",
     "season_months": [
@@ -1595,19 +1595,19 @@
       "google": {
         "price": 411692,
         "url": "https://www.google.com/travel/flights?hl=ko&gl=KR&curr=KRW&q=Flights%20from%20ICN%20to%20BKI%20June%2012%202027%20to%20June%2017%202027",
-        "checked_at": "2026-12-09T12:00:01+09:00"
+        "checked_at": "2026-12-09T15:00:01+09:00"
       },
       "interpark": {
         "price": 601900,
         "url": "https://travel.interpark.com/air/search/a:ICN-a:BKI-20270612/a:BKI-a:ICN-20270617?cabin=ECONOMY&adult=1&child=0&infant=0",
         "condition": "외 8개",
-        "checked_at": "2026-12-09T12:00:01+09:00"
+        "checked_at": "2026-12-09T15:00:01+09:00"
       },
       "kayak": {
         "price": 512500,
         "url": "https://www.kayak.co.kr/flights/ICN-BKI/2027-06-12/2027-06-17?sort=price_a",
         "checked_at": "2026-12-07T15:00:01+09:00",
-        "failed_at": "2026-12-09T12:00:01+09:00"
+        "failed_at": "2026-12-09T15:00:01+09:00"
       }
     },
     "best_source": "google",
@@ -1626,7 +1626,7 @@
     "outbound_date": "2027-06-10",
     "return_date": "2027-06-14",
     "booking_url": "https://www.google.com/travel/flights?hl=ko&gl=KR&curr=KRW&q=Flights%20from%20ICN%20to%20CXR%20June%2010%202027%20to%20June%2014%202027",
-    "last_checked_at": "2026-12-09T09:00:01+09:00",
+    "last_checked_at": "2026-12-09T15:00:01+09:00",
     "last_checked_price_krw": 283541,
     "last_checked_confidence": "browser_verified",
     "season_months": [
@@ -1655,19 +1655,19 @@
       "google": {
         "price": 283541,
         "url": "https://www.google.com/travel/flights?hl=ko&gl=KR&curr=KRW&q=Flights%20from%20ICN%20to%20CXR%20June%2010%202027%20to%20June%2014%202027",
-        "checked_at": "2026-12-09T09:00:01+09:00"
+        "checked_at": "2026-12-09T15:00:01+09:00"
       },
       "interpark": {
-        "price": 375300,
+        "price": 372900,
         "url": "https://travel.interpark.com/air/search/a:ICN-a:CXR-20270610/a:CXR-a:ICN-20270614?cabin=ECONOMY&adult=1&child=0&infant=0",
         "condition": "외 7개",
-        "checked_at": "2026-12-09T09:00:01+09:00"
+        "checked_at": "2026-12-09T15:00:01+09:00"
       },
       "kayak": {
         "price": 457100,
         "url": "https://www.kayak.co.kr/flights/ICN-CXR/2027-09-06/2027-09-13?sort=price_a",
         "checked_at": "2026-12-07T15:00:01+09:00",
-        "failed_at": "2026-12-09T09:00:01+09:00"
+        "failed_at": "2026-12-09T15:00:01+09:00"
       }
     },
     "best_source": "google",
@@ -1686,7 +1686,7 @@
     "outbound_date": "2027-06-05",
     "return_date": "2027-06-09",
     "booking_url": "https://www.google.com/travel/flights?hl=ko&gl=KR&curr=KRW&q=Flights%20from%20ICN%20to%20PQC%20June%205%202027%20to%20June%209%202027",
-    "last_checked_at": "2026-12-09T09:00:01+09:00",
+    "last_checked_at": "2026-12-09T15:00:01+09:00",
     "last_checked_price_krw": 311506,
     "last_checked_confidence": "browser_verified",
     "season_months": [
@@ -1715,19 +1715,19 @@
       "google": {
         "price": 311506,
         "url": "https://www.google.com/travel/flights?hl=ko&gl=KR&curr=KRW&q=Flights%20from%20ICN%20to%20PQC%20June%205%202027%20to%20June%209%202027",
-        "checked_at": "2026-12-09T09:00:01+09:00"
+        "checked_at": "2026-12-09T15:00:01+09:00"
       },
       "interpark": {
-        "price": 404200,
+        "price": 401400,
         "url": "https://travel.interpark.com/air/search/a:ICN-a:PQC-20270605/a:PQC-a:ICN-20270609?cabin=ECONOMY&adult=1&child=0&infant=0",
         "condition": "외 7개",
-        "checked_at": "2026-12-09T09:00:01+09:00"
+        "checked_at": "2026-12-09T15:00:01+09:00"
       },
       "kayak": {
         "price": 266854,
         "url": "https://www.kayak.co.kr/flights/ICN-PQC/2027-06-05/2027-06-09?sort=price_a",
         "checked_at": "2026-10-23T21:00:02+09:00",
-        "failed_at": "2026-12-09T09:00:01+09:00"
+        "failed_at": "2026-12-09T15:00:01+09:00"
       }
     },
     "best_source": "google",
@@ -1746,7 +1746,7 @@
     "outbound_date": "2027-07-10",
     "return_date": "2027-07-14",
     "booking_url": "https://www.google.com/travel/flights?hl=ko&gl=KR&curr=KRW&q=Flights%20from%20ICN%20to%20KLO%20July%2010%202027%20to%20July%2014%202027",
-    "last_checked_at": "2026-12-09T12:00:01+09:00",
+    "last_checked_at": "2026-12-09T15:00:01+09:00",
     "last_checked_price_krw": 400500,
     "last_checked_confidence": "browser_verified",
     "season_months": [
@@ -1775,20 +1775,20 @@
       "google": {
         "price": 400500,
         "url": "https://www.google.com/travel/flights?hl=ko&gl=KR&curr=KRW&q=Flights%20from%20ICN%20to%20KLO%20July%2010%202027%20to%20July%2014%202027",
-        "checked_at": "2026-12-09T12:00:01+09:00"
+        "checked_at": "2026-12-09T15:00:01+09:00"
       },
       "interpark": {
         "price": 512100,
         "url": "https://travel.interpark.com/air/search/a:ICN-a:KLO-20270619/a:KLO-a:ICN-20270625?cabin=ECONOMY&adult=1&child=0&infant=0",
         "condition": "외 11개",
         "checked_at": "2026-12-03T00:00:02+09:00",
-        "failed_at": "2026-12-09T12:00:01+09:00"
+        "failed_at": "2026-12-09T15:00:01+09:00"
       },
       "kayak": {
         "price": 544500,
         "url": "https://www.kayak.co.kr/flights/ICN-KLO/2027-06-11/2027-06-15?sort=price_a",
         "checked_at": "2026-10-23T21:00:02+09:00",
-        "failed_at": "2026-12-09T12:00:01+09:00"
+        "failed_at": "2026-12-09T15:00:01+09:00"
       }
     },
     "best_source": "google",
@@ -1807,7 +1807,7 @@
     "outbound_date": "2027-06-04",
     "return_date": "2027-06-11",
     "booking_url": "https://travel.interpark.com/air/search/a:ICN-a:GUM-20270604/a:GUM-a:ICN-20270611?cabin=ECONOMY&adult=1&child=0&infant=0",
-    "last_checked_at": "2026-12-09T12:00:01+09:00",
+    "last_checked_at": "2026-12-09T15:00:01+09:00",
     "last_checked_price_krw": 525000,
     "last_checked_confidence": "browser_verified",
     "season_months": [
@@ -1836,19 +1836,19 @@
       "google": {
         "price": 526700,
         "url": "https://www.google.com/travel/flights?hl=ko&gl=KR&curr=KRW&q=Flights%20from%20ICN%20to%20GUM%20June%204%202027%20to%20June%2011%202027",
-        "checked_at": "2026-12-09T12:00:01+09:00"
+        "checked_at": "2026-12-09T15:00:01+09:00"
       },
       "interpark": {
         "price": 525000,
         "url": "https://travel.interpark.com/air/search/a:ICN-a:GUM-20270604/a:GUM-a:ICN-20270611?cabin=ECONOMY&adult=1&child=0&infant=0",
         "condition": "외 11개",
-        "checked_at": "2026-12-09T12:00:01+09:00"
+        "checked_at": "2026-12-09T15:00:01+09:00"
       },
       "kayak": {
         "price": 619624,
         "url": "https://www.kayak.co.kr/flights/ICN-GUM/2027-06-04/2027-06-11?sort=price_a",
         "checked_at": "2026-10-23T21:00:02+09:00",
-        "failed_at": "2026-12-09T12:00:01+09:00"
+        "failed_at": "2026-12-09T15:00:01+09:00"
       }
     },
     "best_source": "interpark",
@@ -1863,12 +1863,12 @@
   "saipan": {
     "name_ko": "사이판",
     "region": "태평양",
-    "trip_length_days": 4,
-    "outbound_date": "2027-07-04",
-    "return_date": "2027-07-08",
-    "booking_url": "https://www.google.com/travel/flights?hl=ko&gl=KR&curr=KRW&q=Flights%20from%20ICN%20to%20SPN%20July%204%202027%20to%20July%208%202027",
-    "last_checked_at": "2026-12-09T12:00:01+09:00",
-    "last_checked_price_krw": 699600,
+    "trip_length_days": 5,
+    "outbound_date": "2027-09-08",
+    "return_date": "2027-09-13",
+    "booking_url": "https://www.google.com/travel/flights?hl=ko&gl=KR&curr=KRW&q=Flights%20from%20ICN%20to%20SPN%20September%208%202027%20to%20September%2013%202027",
+    "last_checked_at": "2026-12-09T15:00:01+09:00",
+    "last_checked_price_krw": 690400,
     "last_checked_confidence": "browser_verified",
     "season_months": [
       1,
@@ -1891,29 +1891,29 @@
     "lowest_source_url": "https://www.kayak.co.kr/flights/ICN-SPN/2027-07-04/2027-07-08?sort=price_a",
     "lowest_travel_dates": "2027-07-04 ~ 2027-07-08 (4박)",
     "lowest_confidence": "browser_verified",
-    "gap_to_record_pct": 58.9,
+    "gap_to_record_pct": 56.8,
     "sources": {
       "google": {
-        "price": 699600,
-        "url": "https://www.google.com/travel/flights?hl=ko&gl=KR&curr=KRW&q=Flights%20from%20ICN%20to%20SPN%20July%204%202027%20to%20July%208%202027",
-        "checked_at": "2026-12-09T12:00:01+09:00"
+        "price": 690400,
+        "url": "https://www.google.com/travel/flights?hl=ko&gl=KR&curr=KRW&q=Flights%20from%20ICN%20to%20SPN%20September%208%202027%20to%20September%2013%202027",
+        "checked_at": "2026-12-09T15:00:01+09:00"
       },
       "interpark": {
-        "price": 699600,
-        "url": "https://travel.interpark.com/air/search/a:ICN-a:SPN-20270704/a:SPN-a:ICN-20270708?cabin=ECONOMY&adult=1&child=0&infant=0",
+        "price": 690400,
+        "url": "https://travel.interpark.com/air/search/a:ICN-a:SPN-20270908/a:SPN-a:ICN-20270913?cabin=ECONOMY&adult=1&child=0&infant=0",
         "condition": "외 8개",
-        "checked_at": "2026-12-09T12:00:01+09:00"
+        "checked_at": "2026-12-09T15:00:01+09:00"
       },
       "kayak": {
         "price": 682400,
         "url": "https://www.kayak.co.kr/flights/ICN-SPN/2027-07-04/2027-07-08?sort=price_a",
         "checked_at": "2026-12-07T15:00:01+09:00",
-        "failed_at": "2026-12-09T12:00:01+09:00"
+        "failed_at": "2026-12-09T15:00:01+09:00"
       }
     },
     "best_source": "google",
     "suspicious": false,
-    "prev_checked_price_krw": 699600,
+    "prev_checked_price_krw": 690400,
     "lowest_source": "kayak",
     "lowest_outbound": "2027-07-04",
     "lowest_return": "2027-07-08",
